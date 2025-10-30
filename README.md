@@ -35,8 +35,8 @@ The simulation features:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/boids.git
-cd boids
+git clone https://github.com/yourusername/swarm_sim.git
+cd swarm_sim
 ```
 
 2. Install dependencies:
@@ -143,7 +143,7 @@ Unlike traditional boids, this simulation enforces strict no-go zones:
 ## Project Structure
 
 ```
-boids/
+swarm_sim/
 ├── boids.py           # Main simulation code
 ├── README.md          # This file
 ├── requirements.txt   # Python dependencies
